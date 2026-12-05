@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# figures the notebook writes when run
+/Ts_diagrams.png
+/desuperheater_tradeoff.png

@@ -1,0 +1,9 @@
+state,fluid,location,T_C,P_MPa,h_kJ_per_kg,s_kJ_per_kgK
+1,CO2,Evaporator exit,-30.0,1.43,436.82,2.0
+2,CO2,Compressor exit,20.2,2.72,472.44,2.03
+3,CO2,Cascade HX exit,-9.0,2.72,178.8,0.92
+4,CO2,Valve exit,-30.0,1.43,178.8,0.94
+5,NH3,Cascade HX exit,-14.0,0.25,1590.96,6.3
+6,NH3,Compressor exit,141.97,1.35,1923.97,6.51
+7,NH3,Condenser exit,35.0,1.35,511.56,2.05
+8,NH3,Valve exit,-14.0,0.25,511.56,2.13
