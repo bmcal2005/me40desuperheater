@@ -1,10 +1,10 @@
-# CO₂–Ammonia Cascade Freezer with Waste-Heat Recovery
+# CO₂-Ammonia Cascade Freezer with Waste-Heat Recovery
 
 <p align="center">
   <img src="figures/cycle_diagram.svg" alt="Two-loop CO2/NH3 cascade cycle" width="620">
 </p>
 
-A thermodynamic model of a **100 kW industrial blast freezer** (−20 °C) built as a CO₂/ammonia cascade, for a frozen-food plant in the East Bay. The project answers two questions:
+A thermodynamic model of a **100 kW industrial blast freezer** (-20 °C) built as a CO₂/ammonia cascade, for a frozen-food plant in the East Bay. The project answers two questions:
 
 1. **What handoff temperature between the two loops gives the best COP?**
 2. **Can the hot ammonia leaving its compressor make the plant's 60 °C sanitation water,** which is currently heated with natural gas?
@@ -15,7 +15,7 @@ Final project for ME40 Thermodynamics, UC Berkeley, Fall 2026. Everything is in 
 
 | | |
 |---|---|
-| Optimal handoff (CO₂ condensing) | **−9 °C**, with NH₃ evaporating at −14 °C |
+| Optimal handoff (CO₂ condensing) | **-9 °C**, with NH₃ evaporating at -14 °C |
 | Cascade COP | **2.04**, about 55% of the Carnot limit (3.74) |
 | Compressor power | 48.9 kW: 13.8 kW for CO₂ + 35.1 kW for NH₃ |
 | Mass flows | CO₂ 0.39 kg/s, NH₃ 0.105 kg/s |
@@ -23,7 +23,7 @@ Final project for ME40 Thermodynamics, UC Berkeley, Fall 2026. Everything is in 
 | Hot water recovered by the desuperheater | **19.5 kW**: 373 L/h heated from 15 to 60 °C |
 | Natural gas avoided | about 4,700 therms/yr, or about 25 t CO₂/yr |
 
-- **The optimum is flat.** A −5 °C first guess is only 0.3% worse, so the setpoint is forgiving.
+- **The optimum is flat.** A -5 °C first guess is only 0.3% worse, so the setpoint is forgiving.
 - **Weather matters far more.** COP ranges from 3.06 (15 °C condensing) to 1.73 (45 °C).
 - **The desuperheater doesn't change the refrigeration COP.** It only captures superheat the condenser would otherwise dump to the air.
 
@@ -47,10 +47,10 @@ Final project for ME40 Thermodynamics, UC Berkeley, Fall 2026. Everything is in 
 - Isenthalpic expansion valves.
 - Adiabatic compressors with 75% isentropic efficiency.
 - Approaches:
-  - 10 K in the freezer evaporator: CO₂ evaporates at −30 °C.
+  - 10 K in the freezer evaporator: CO₂ evaporates at -30 °C.
   - 5 K in the cascade heat exchanger.
   - NH₃ condenses at 35 °C: 25 °C design-day air plus a 10 K approach.
-- Handoff swept from −25 to 10 °C in 0.25 K steps.
+- Handoff swept from -25 to 10 °C in 0.25 K steps.
 - Desuperheater:
   - Counterflow, with water heated from 15 to 60 °C.
   - 10 K pinch, so the NH₃ is cooled to 70 °C and stays superheated.
